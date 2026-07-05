@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>コラム一覧｜おかやまAIワークス</title>
+<meta name="description" content="小規模事業者の事務とAI活用に関するコラム一覧。事務の外注判断、AI導入のつまずき、月末の請求業務の段取りなど、社長の時間を本業に戻すための読みものです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-eyebrow">事務とAIをまるごと任せる</span>
+      おかやまAIワークス
+    </a>
+    <nav class="gnav" aria-label="グローバルナビゲーション">
+      <a href="index.html#service">選ばれる理由</a>
+      <a href="index.html#plans">料金プラン</a>
+      <a href="index.html#flow">ご利用の流れ</a>
+      <a href="column.html" aria-current="page">コラム</a>
+      <a href="profile.html">プロフィール</a>
+    </nav>
+    <a class="header-cta js-form-link" href="index.html#contact">無料15分診断を予約</a>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero">
+    <div class="container narrow">
+      <span class="cat">COLUMN</span>
+      <h1>事務とAIの「困った」に答えるコラム</h1>
+      <p class="meta">小規模事業者の社長の時間を本業に戻すための読みものです。</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="columns-grid">
+        <a class="column-card" href="column-hire-or-outsource.html">
+          <span class="cat">事務の外注</span>
+          <h3>事務員を雇うか、外注するか。小さな会社の判断基準</h3>
+          <p>求人を出す前に、週あたりの事務時間を測ってみてください。雇用と外注の分かれ目は、実は数字で判断できます。</p>
+          <span class="more">続きを読む →</span>
+        </a>
+        <a class="column-card" href="column-ai-fails.html">
+          <span class="cat">AI活用</span>
+          <h3>ChatGPTを入れたのに、事務が減らない。その理由</h3>
+          <p>ツールを契約しただけでは月末の請求業務は変わりません。小さな会社でよくあるつまずきと、正しい順番の話。</p>
+          <span class="more">続きを読む →</span>
+        </a>
+        <a class="column-card" href="column-month-end.html">
+          <span class="cat">業務改善</span>
+          <h3>月末の請求書作成に追われないための段取り</h3>
+          <p>請求書づくりの時間の大半は「書く」ではなく「探す」に消えています。月末の夜を取り戻す3つの手順。</p>
+          <span class="more">続きを読む →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta" id="contact">
+    <div class="final-deco f1" aria-hidden="true"></div>
+    <div class="final-deco f2" aria-hidden="true"></div>
+    <div class="container">
+      <span class="sec-label">お問い合わせ</span>
+      <h2 class="sec-title">読んで気になったことを、15分で話してみませんか</h2>
+      <p>コラムの内容を自社に当てはめるとどうなるか。具体的な状況を聞かせてください。</p>
+      <a class="cta-btn js-form-link" href="index.html#contact">無料15分 事務時間診断を予約する<span class="arrow">→</span></a>
+      <p class="cta-note">相談だけで終わってもかまいません。お気軽にどうぞ。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a class="footer-logo" href="index.html">
+        <span class="logo-eyebrow">事務とAIをまるごと任せる</span>
+        おかやまAIワークス
+      </a>
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <a href="index.html#plans">料金プラン</a>
+        <a href="index.html#flow">ご利用の流れ</a>
+        <a href="index.html#faq">よくあるご質問</a>
+        <a href="column.html">コラム</a>
+        <a href="profile.html">プロフィール</a>
+      </nav>
+    </div>
+    <p class="footer-copy">&copy; おかやまAIワークス</p>
+  </div>
+</footer>
+
+<script>
+const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeqCo3B7r3iqWG-JY3RHmTS7NC4UGu-FPBbFNzZgVuKXUeOMA/viewform";
+if (FORM_URL) {
+  document.querySelectorAll(".js-form-link").forEach(a => {
+    a.href = FORM_URL; a.target = "_blank"; a.rel = "noopener";
+  });
+}
+</script>
+
+</body>
+</html>
